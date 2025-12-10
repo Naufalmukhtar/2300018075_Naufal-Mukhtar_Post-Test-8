@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "363793363556",
+    "firebase_url": "https://post8-6110a-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "post8-6110a",
+    "storage_bucket": "post8-6110a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:363793363556:android:a1bb743aa4996333d9e571",
+        "android_client_info": {
+          "package_name": "com.naufal.post8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXrkZh9J6QBXtqpa3isjbA4gmnOfimKds"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:363793363556:android:6c0add73ccf8a93dd9e571",
+        "android_client_info": {
+          "package_name": "com.naufal.prak8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXrkZh9J6QBXtqpa3isjbA4gmnOfimKds"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
